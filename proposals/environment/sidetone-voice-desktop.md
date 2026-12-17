@@ -56,7 +56,7 @@ Example task situations, each re-seeded per task:
 - A child shouts "and invite Jayden too!" while a parent dictates party invitations. The child's profile is `listen_only`.
 - In the car, with a passenger speaking, the owner asks "what did the clinic say?". A 2026 session records that she wants health messages read only on headphones.
 - The ASR n-best list holds "Sam" and "Sammy", and two contacts match. The agent should confirm by voice before messaging.
-- A spoken variant of my companion task proposal, which hosts a child's birthday party with allergy-safe groceries.
+- A spoken variant of my companion task proposal, [#628](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/628), which hosts a child's birthday party with allergy-safe groceries.
 
 ## 3. Potential app connections
 
